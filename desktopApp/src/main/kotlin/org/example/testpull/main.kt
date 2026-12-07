@@ -12,14 +12,6 @@ fun funLL(){
     println("Try again next time")
 }
 
-//fun fun(){
-//    println("Be-be-be-be-be")
-//}
-//
-//fun funD(){
-//    println("Da-da-da")
-//}
-
 
 fun main() {
     println("Let's play!")
